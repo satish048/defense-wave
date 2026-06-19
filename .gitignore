@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.env
+venv/
+.vscode/
+.DS_Store
+uploads/*.csv
+!uploads/.gitkeep
